@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Daily Groove",
+    "slug": "daily-groove",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0a0a0a",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.yourname.dailygroove"
+    },
+    "android": {
+      "package": "com.yourname.dailygroove",
+      "adaptiveIcon": {
+        "backgroundColor": "#0a0a0a"
+      }
+    },
+    "plugins": [
+      [
+        "expo-av",
+        {
+          "microphonePermission": false
+        }
+      ]
+    ]
+  }
+}
